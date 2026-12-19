@@ -100,6 +100,10 @@
 
 ![S.M.79 serie 1](/italy/air/tier_1_img/SM79Serie1_1_irl.png)
 
+![S.M.79 serie 1](/italy/air/tier_1_img/SM79Serie1_2.png)
+
+![S.M.79 serie 1](/italy/air/tier_1_img/SM79Serie1_2_irl.png)
+
 # S.M.79 serie 8
 
 ![S.M.79 serie 8](/italy/air/tier_1_img/SM79Serie8_1.png)
