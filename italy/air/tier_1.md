@@ -82,6 +82,10 @@
 
 ![S.81](/italy/air/tier_1_img/S81_1_irl.png)
 
+![S.81](/italy/air/tier_1_img/S81_2.png)
+
+![S.81](/italy/air/tier_1_img/S81_2_irl.png)
+
 # BR.20DR
 
 ![BR.20DR](/italy/air/tier_1_img/BR20DR_1.png)
