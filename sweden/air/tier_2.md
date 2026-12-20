@@ -33,3 +33,9 @@
 ![Hurricane Mk I/L](/sweden/air/tier_2_img/HurricaneMkIL_1.png)
 
 ![Hurricane Mk I/L](/sweden/air/tier_2_img/HurricaneMkIL_1_irl.png)
+
+# Fokker D.XXI
+
+![Fokker D.XXI](/sweden/air/tier_2_img/FokkerDXXI_1.png)
+
+![Fokker D.XXI](/sweden/air/tier_2_img/FokkerDXXI_1_irl.png)
