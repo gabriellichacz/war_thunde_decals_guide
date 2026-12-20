@@ -22,11 +22,23 @@
 
 ![CR.32](/italy/air/tier_1_img/CR32_1_irl.png)
 
+![CR.32](/italy/air/tier_1_img/CR32_2.png)
+
+![CR.32](/italy/air/tier_1_img/CR32_2_irl.png)
+
+![CR.32](/italy/air/tier_1_img/CR32_3.png)
+
+![CR.32](/italy/air/tier_1_img/CR32_3_irl.png)
+
 # CR.32 Quater
 
 ![CR.32 Quater](/italy/air/tier_1_img/CR32Quater_1.png)
 
 ![CR.32 Quater](/italy/air/tier_1_img/CR32Quater_1_irl.png)
+
+![CR.32 Quater](/italy/air/tier_1_img/CR32Quater_2.png)
+
+![CR.32 Quater](/italy/air/tier_1_img/CR32Quater_2_irl.png)
 
 # CR.42 Falco
 
