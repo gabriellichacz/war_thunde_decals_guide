@@ -38,7 +38,7 @@
 
 ![C.205 serie 1](/italy/air/tier_2_img/C205serie1_1.png)
 
-![C.205 serie 1](/italy/air/tier_2_img/205serie1_1_irl.png)
+![C.205 serie 1](/italy/air/tier_2_img/C205serie1_1_irl.png)
 
 # Ju 87 D-3
 
@@ -66,9 +66,9 @@
 
 # S.M.79 B
 
-![S.M.79 bis/N](/italy/air/tier_2_img/SM79B_1.png)
+![S.M.79 B](/italy/air/tier_2_img/SM79B_1.png)
 
-![S.M.79 bis/N](/italy/air/tier_2_img/SM79B_1_irl.png)
+![S.M.79 B](/italy/air/tier_2_img/SM79B_1_irl.png)
 
 # Z.1007 bis serie 3
 
