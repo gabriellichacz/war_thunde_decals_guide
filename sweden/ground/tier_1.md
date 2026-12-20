@@ -6,9 +6,9 @@
 
 # BT-42
 
-![BT42](/sweden/ground/tier_1_img/BT42_1.png)
+![BT-42](/sweden/ground/tier_1_img/BT42_1.png)
 
-![Strv m/31](/sweden/ground/tier_1_img/BT42_1_irl.png)
+![BT-42](/sweden/ground/tier_1_img/BT42_1_irl.png)
 
 # Strv m/38
 
