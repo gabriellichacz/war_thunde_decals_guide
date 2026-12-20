@@ -63,4 +63,3 @@
 ![sWaTrgInf](/germany/ground/tier_7_img/sWaTrgInf_1.png)
 
 ![sWaTrgInf](/germany/ground/tier_7_img/sWaTrgInf_1_irl.png)
-

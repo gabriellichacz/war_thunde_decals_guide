@@ -57,4 +57,3 @@
 ![F-5E](/germany/air/tier_7_img/F5E_1.png)
 
 ![F-5E](/germany/air/tier_7_img/F5E_1_irl.png)
-

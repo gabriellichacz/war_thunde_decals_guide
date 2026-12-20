@@ -9,4 +9,3 @@
 ![EC-665 Tiger UHT](/germany/helicopters/tier_7_img/EC665TigerUHT_1.png)
 
 ![EC-665 Tiger UHT](/germany/helicopters/tier_7_img/EC665TigerUHT_1_irl.png)
-
