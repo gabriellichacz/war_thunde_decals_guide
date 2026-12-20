@@ -60,9 +60,9 @@
 
 # Breda 88 (P.XI)
 
-![Breda 88 (P.XI)](/italy/air/tier_1_img/Breda88_1.png)
+![Breda 88 (P.XI)](/italy/air/tier_1_img/Breda88PXI_1.png)
 
-![Breda 88 (P.XI)](/italy/air/tier_1_img/Breda88_1_irl.png)
+![Breda 88 (P.XI)](/italy/air/tier_1_img/Breda88PXI_1_irl.png)
 
 # P.108A serie 2
 
