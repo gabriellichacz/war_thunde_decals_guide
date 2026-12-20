@@ -34,6 +34,10 @@
 
 ![CR.42 Falco](/italy/air/tier_1_img/CR42Falco_1_irl.png)
 
+![CR.42 Falco](/italy/air/tier_1_img/CR42Falco_2.png)
+
+![CR.42 Falco](/italy/air/tier_1_img/CR42Falco_2_irl.png)
+
 # G.50 Freccia serie 2
 
 ![G.50 Freccia serie 2](/italy/air/tier_1_img/G50Serie2_1.png)
