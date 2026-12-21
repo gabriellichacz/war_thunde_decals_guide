@@ -4,6 +4,18 @@
 
 ![Hurricane Mk IIB/Trop](/british/air/tier_2_img/HurricaneMkIIBTrop_1_irl.png)
 
+![Hurricane Mk IIB/Trop](/british/air/tier_2_img/HurricaneMkIIBTrop_2.png)
+
+![Hurricane Mk IIB/Trop](/british/air/tier_2_img/HurricaneMkIIBTrop_2_irl.png)
+
+![Hurricane Mk IIB/Trop](/british/air/tier_2_img/HurricaneMkIIBTrop_3.png)
+
+![Hurricane Mk IIB/Trop](/british/air/tier_2_img/HurricaneMkIIBTrop_3_irl.png)
+
+![Hurricane Mk IIB/Trop](/british/air/tier_2_img/HurricaneMkIIBTrop_4.png)
+
+![Hurricane Mk IIB/Trop](/british/air/tier_2_img/HurricaneMkIIBTrop_4_irl.png)
+
 # Hurricane Mk I/L
 
 ![Hurricane Mk I/L](/british/air/tier_2_img/HurricaneMkIL_1.png)
