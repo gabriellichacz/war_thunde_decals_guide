@@ -76,6 +76,18 @@
 
 ![Yer-2 (M-105R) LU](/russia/air/tier_3_img/Yer2M105RLU_1_irl.png)
 
+# Yer-2 (M-105) TAT
+
+![Yer-2 (M-105) TAT](/russia/air/tier_3_img/Yer2M105TAT_1.png)
+
+![Yer-2 (M-105) TAT](/russia/air/tier_3_img/Yer2M105TAT_1_irl.png)
+
+# Yer-2 (M-105R) TAT
+
+![Yer-2 (M-105R) TAT](/russia/air/tier_3_img/Yer2M105RTAT_1.png)
+
+![Yer-2 (M-105R) TAT](/russia/air/tier_3_img/Yer2M105RTAT_1_irl.png)
+
 # Pe-2-110
 
 ![Pe-2-110](/russia/air/tier_3_img/Pe2110_1.png)

@@ -47,8 +47,8 @@
 
 ![Spj fm/43-44](/sweden/ground/tier_2_img/Spjfm4344_1_irl.png)
 
-# Sav m/42 (1946)
+# Sav m/43 (1946)
 
-![Sav m/42 (1946)](/sweden/ground/tier_2_img/Savm421946_1.png)
+![Sav m/43 (1946)](/sweden/ground/tier_2_img/Savm421946_1.png)
 
-![Sav m/42 (1946)](/sweden/ground/tier_2_img/Savm421946_1_irl.png)
+![Sav m/43 (1946)](/sweden/ground/tier_2_img/Savm421946_1_irl.png)
