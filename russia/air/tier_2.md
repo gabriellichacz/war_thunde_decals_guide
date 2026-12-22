@@ -135,3 +135,9 @@
 ![Pe-2-83](/russia/air/tier_2_img/Pe283_1.png)
 
 ![Pe-2-83](/russia/air/tier_2_img/Pe283_1_irl.png)
+
+# Hurricane Mk IIB
+
+![Hurricane Mk IIB](/russia/air/tier_2_img/HurricaneMkIIB_1.png)
+
+![Hurricane Mk IIB](/russia/air/tier_2_img/HurricaneMkIIB_1_irl.png)
