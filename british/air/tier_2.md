@@ -22,6 +22,14 @@
 
 ![Hurricane Mk I/L](/british/air/tier_2_img/HurricaneMkIL_1_irl.png)
 
+![Hurricane Mk I/L](/british/air/tier_2_img/HurricaneMkIL_2.png)
+
+![Hurricane Mk I/L](/british/air/tier_2_img/HurricaneMkIL_2_irl.png)
+
+![Hurricane Mk I/L](/british/air/tier_2_img/HurricaneMkIL_3.png)
+
+![Hurricane Mk I/L](/british/air/tier_2_img/HurricaneMkIL_3_irl.png)
+
 # Typhoon Mk 1a
 
 ![Typhoon Mk 1a](/british/air/tier_2_img/TyphonMk1a_1.png)
