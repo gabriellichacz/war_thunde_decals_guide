@@ -64,6 +64,10 @@
 
 ![Spitfire Mk Vb/trop](/british/air/tier_2_img/SpitfireMkVbtrop_1_irl.png)
 
+![Spitfire Mk Vb/trop](/british/air/tier_2_img/SpitfireMkVbtrop_2.png)
+
+![Spitfire Mk Vb/trop](/british/air/tier_2_img/SpitfireMkVbtrop_2_irl.png)
+
 # Spitfire Mk Vb
 
 ![Spitfire Mk Vb](/british/air/tier_2_img/SpitfireMkVb_1.png)
@@ -159,7 +163,6 @@
 ![Firecrest](/british/air/tier_2_img/Firecrest_1.png)
 
 ![Firecrest](/british/air/tier_2_img/Firecrest_1_irl.png)
-
 
 # Hurricane Mk I/L FAA M
 
