@@ -54,6 +54,10 @@
 
 ![Spitfire Mk IIb](/british/air/tier_2_img/SpitfireMkIIb_1_irl.png)
 
+![Spitfire Mk IIb](/british/air/tier_2_img/SpitfireMkIIb_2.png)
+
+![Spitfire Mk IIb](/british/air/tier_2_img/SpitfireMkIIb_2_irl.png)
+
 # Spitfire Mk Vb/trop
 
 ![Spitfire Mk Vb/trop](/british/air/tier_2_img/SpitfireMkVbtrop_1.png)
