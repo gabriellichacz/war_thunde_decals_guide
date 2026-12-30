@@ -74,6 +74,10 @@
 
 ![Seafire F Mk XVII](/british/air/tier_4_img/SeafireFMkXVII_1_irl.png)
 
+![Seafire F Mk XVII](/british/air/tier_4_img/SeafireFMkXVII_2.png)
+
+![Seafire F Mk XVII](/british/air/tier_4_img/SeafireFMkXVII_2_irl.png)
+
 # Seafire FR 47
 
 ![Seafire FR 47](/british/air/tier_4_img/SeafireFR47_1.png)
