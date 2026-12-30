@@ -118,6 +118,14 @@
 
 ![Hornet Mk.III](/british/air/tier_4_img/HornetMkIII_1_irl.png)
 
+![Hornet Mk.III](/british/air/tier_4_img/HornetMkIII_2.png)
+
+![Hornet Mk.III](/british/air/tier_4_img/HornetMkIII_2_irl.png)
+
+![Hornet Mk.III](/british/air/tier_4_img/HornetMkIII_3.png)
+
+![Hornet Mk.III](/british/air/tier_4_img/HornetMkIII_3_irl.png)
+
 # Lancaster B Mk I
 
 ![Lancaster B Mk I](/british/air/tier_4_img/LancasterBMkI_1.png)
