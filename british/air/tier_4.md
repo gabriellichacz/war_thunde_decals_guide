@@ -22,6 +22,14 @@
 
 ![Spitfire F Mk XVIIIe](/british/air/tier_4_img/SpitfireFMkXVIIIe_1_irl.png)
 
+![Spitfire F Mk XVIIIe](/british/air/tier_4_img/SpitfireFMkXVIIIe_2.png)
+
+![Spitfire F Mk XVIIIe](/british/air/tier_4_img/SpitfireFMkXVIIIe_2_irl.png)
+
+![Spitfire F Mk XVIIIe](/british/air/tier_4_img/SpitfireFMkXVIIIe_3.png)
+
+![Spitfire F Mk XVIIIe](/british/air/tier_4_img/SpitfireFMkXVIIIe_3_irl.png)
+
 # Spitfire LF Mk IX
 
 ![Spitfire LF Mk IX](/british/air/tier_4_img/SpitfireLFMkIX_1.png)
