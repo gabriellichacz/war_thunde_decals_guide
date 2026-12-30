@@ -82,6 +82,10 @@
 
 ![Spitfire Mk Vb](/british/air/tier_2_img/SpitfireMkVb_1_irl.png)
 
+![Spitfire Mk Vb](/british/air/tier_2_img/SpitfireMkVb_2.png)
+
+![Spitfire Mk Vb](/british/air/tier_2_img/SpitfireMkVb_2_irl.png)
+
 # Sea Hurricane Mk IB
 
 ![Sea Hurricane Mk IB](/british/air/tier_2_img/SeaHurricaneMkIB_1.png)
