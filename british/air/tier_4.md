@@ -4,11 +4,23 @@
 
 ![Tempest Mk V](/british/air/tier_4_img/TempestMkV_1_irl.png)
 
+![Tempest Mk V](/british/air/tier_4_img/TempestMkV_2.png)
+
+![Tempest Mk V](/british/air/tier_4_img/TempestMkV_2_irl.png)
+
 # Tempest Mk II
 
 ![Tempest Mk II](/british/air/tier_4_img/TempestMkII_1.png)
 
 ![Tempest Mk II](/british/air/tier_4_img/TempestMkII_1_irl.png)
+
+![Tempest Mk II](/british/air/tier_4_img/TempestMkII_2.png)
+
+![Tempest Mk II](/british/air/tier_4_img/TempestMkII_2_irl.png)
+
+![Tempest Mk II](/british/air/tier_4_img/TempestMkII_3.png)
+
+![Tempest Mk II](/british/air/tier_4_img/TempestMkII_3_irl.png)
 
 # Spitfire F Mk XIVe
 
