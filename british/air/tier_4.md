@@ -90,6 +90,10 @@
 
 ![Sea Fury FB 11](/british/air/tier_4_img/SeaFuryFB11_1_irl.png)
 
+![Sea Fury FB 11](/british/air/tier_4_img/SeaFuryFB11_2.png)
+
+![Sea Fury FB 11](/british/air/tier_4_img/SeaFuryFB11_2_irl.png)
+
 # Welkin F.Mk.I
 
 ![Welkin F.Mk.I](/british/air/tier_4_img/WelkinFMkI_1.png)
