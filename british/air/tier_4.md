@@ -36,6 +36,22 @@
 
 ![Spitfire LF Mk IX](/british/air/tier_4_img/SpitfireLFMkIX_1_irl.png)
 
+![Spitfire LF Mk IX](/british/air/tier_4_img/SpitfireLFMkIX_2.png)
+
+![Spitfire LF Mk IX](/british/air/tier_4_img/SpitfireLFMkIX_2_irl.png)
+
+![Spitfire LF Mk IX](/british/air/tier_4_img/SpitfireLFMkIX_3.png)
+
+![Spitfire LF Mk IX](/british/air/tier_4_img/SpitfireLFMkIX_3_irl.png)
+
+![Spitfire LF Mk IX](/british/air/tier_4_img/SpitfireLFMkIX_4.png)
+
+![Spitfire LF Mk IX](/british/air/tier_4_img/SpitfireLFMkIX_4_irl.png)
+
+![Spitfire LF Mk IX](/british/air/tier_4_img/SpitfireLFMkIX_5.png)
+
+![Spitfire LF Mk IX](/british/air/tier_4_img/SpitfireLFMkIX_5_irl.png)
+
 # Spitfire F Mk 22
 
 ![Spitfire F Mk 22](/british/air/tier_4_img/SpitfireFMk22_1.png)
@@ -48,6 +64,9 @@
 
 ![Spitfire F Mk 24](/british/air/tier_4_img/SpitfireFMk24_1_irl.png)
 
+![Spitfire F Mk 24](/british/air/tier_4_img/SpitfireFMk24_2.png)
+
+![Spitfire F Mk 24](/british/air/tier_4_img/SpitfireFMk24_2_irl.png)
 
 # Seafire F Mk XVII
 
