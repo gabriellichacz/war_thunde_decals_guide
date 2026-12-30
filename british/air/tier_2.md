@@ -30,11 +30,11 @@
 
 ![Hurricane Mk I/L](/british/air/tier_2_img/HurricaneMkIL_3_irl.png)
 
-# Typhoon Mk 1a
+# Typhoon Mk Ia
 
-![Typhoon Mk 1a](/british/air/tier_2_img/TyphonMk1a_1.png)
+![Typhoon Mk Ia](/british/air/tier_2_img/TyphonMk1a_1.png)
 
-![Typhoon Mk 1a](/british/air/tier_2_img/TyphonMk1a_1_irl.png)
+![Typhoon Mk Ia](/british/air/tier_2_img/TyphonMk1a_1_irl.png)
 
 # Spitfire Mk Ia
 
@@ -48,6 +48,10 @@
 
 ![Spitfire Mk IIa](/british/air/tier_2_img/SpitfireMkIIa_1_irl.png)
 
+![Spitfire Mk IIa](/british/air/tier_2_img/SpitfireMkIIa_2.png)
+
+![Spitfire Mk IIa](/british/air/tier_2_img/SpitfireMkIIa_2_irl.png)
+
 # Spitfire Mk IIb
 
 ![Spitfire Mk IIb](/british/air/tier_2_img/SpitfireMkIIb_1.png)
@@ -57,6 +61,10 @@
 ![Spitfire Mk IIb](/british/air/tier_2_img/SpitfireMkIIb_2.png)
 
 ![Spitfire Mk IIb](/british/air/tier_2_img/SpitfireMkIIb_2_irl.png)
+
+![Spitfire Mk IIb](/british/air/tier_2_img/SpitfireMkIIb_3.png)
+
+![Spitfire Mk IIb](/british/air/tier_2_img/SpitfireMkIIb_3_irl.png)
 
 # Spitfire Mk Vb/trop
 
