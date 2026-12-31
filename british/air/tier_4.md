@@ -132,11 +132,23 @@
 
 ![Lancaster B Mk I](/british/air/tier_4_img/LancasterBMkI_1_irl.png)
 
+![Lancaster B Mk I](/british/air/tier_4_img/LancasterBMkI_2.png)
+
+![Lancaster B Mk I](/british/air/tier_4_img/LancasterBMkI_2_irl.png)
+
 # Lancaster B Mk III
 
 ![Lancaster B Mk III](/british/air/tier_4_img/LancasterBMkIII_1.png)
 
 ![Lancaster B Mk III](/british/air/tier_4_img/LancasterBMkIII_1_irl.png)
+
+![Lancaster B Mk III](/british/air/tier_4_img/LancasterBMkIII_2.png)
+
+![Lancaster B Mk III](/british/air/tier_4_img/LancasterBMkIII_2_irl.png)
+
+![Lancaster B Mk III](/british/air/tier_4_img/LancasterBMkIII_3.png)
+
+![Lancaster B Mk III](/british/air/tier_4_img/LancasterBMkIII_3_irl.png)
 
 # Lincoln B Mk II
 
