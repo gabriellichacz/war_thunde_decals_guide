@@ -161,3 +161,7 @@
 ![Shackleton MR.Mk.2](/british/air/tier_4_img/ShackletonMRMk2_1.png)
 
 ![Shackleton MR.Mk.2](/british/air/tier_4_img/ShackletonMRMk2_1_irl.png)
+
+![Shackleton MR.Mk.2](/british/air/tier_4_img/ShackletonMRMk2_2.png)
+
+![Shackleton MR.Mk.2](/british/air/tier_4_img/ShackletonMRMk2_2_irl.png)
