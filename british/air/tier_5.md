@@ -82,6 +82,10 @@
 
 ![Washington B.Mk.I](/british/air/tier_5_img/WashingtonBMkI_1_irl.png)
 
+![Washington B.Mk.I](/british/air/tier_5_img/WashingtonBMkI_2.png)
+
+![Washington B.Mk.I](/british/air/tier_5_img/WashingtonBMkI_2_irl.png)
+
 # Canberra B Mk 2
 
 ![Canberra B Mk 2](/british/air/tier_5_img/CanberraBMk2_1.png)
