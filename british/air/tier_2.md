@@ -116,17 +116,33 @@
 
 ![Beaufighter Mk VIc](/british/air/tier_2_img/BeaufighterMkVIc_1_irl.png)
 
+![Beaufighter Mk VIc](/british/air/tier_2_img/BeaufighterMkVIc_2.png)
+
+![Beaufighter Mk VIc](/british/air/tier_2_img/BeaufighterMkVIc_2_irl.png)
+
 # Beaufighter Mk X
 
 ![Beaufighter Mk X](/british/air/tier_2_img/BeaufighterMkX_1.png)
 
 ![Beaufighter Mk X](/british/air/tier_2_img/BeaufighterMkX_1_irl.png)
 
+![Beaufighter Mk X](/british/air/tier_2_img/BeaufighterMkX_2.png)
+
+![Beaufighter Mk X](/british/air/tier_2_img/BeaufighterMkX_2_irl.png)
+
+![Beaufighter Mk X](/british/air/tier_2_img/BeaufighterMkX_3.png)
+
+![Beaufighter Mk X](/british/air/tier_2_img/BeaufighterMkX_3_irl.png)
+
 # Beaufighter Mk 21
 
 ![Beaufighter Mk 21](/british/air/tier_2_img/BeaufighterMk21_1.png)
 
 ![Beaufighter Mk 21](/british/air/tier_2_img/BeaufighterMk21_1_irl.png)
+
+![Beaufighter Mk 21](/british/air/tier_2_img/BeaufighterMk21_2.png)
+
+![Beaufighter Mk 21](/british/air/tier_2_img/BeaufighterMk21_2_irl.png)
 
 # Tempest Mk V (Vickers P)
 
